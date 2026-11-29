@@ -1,0 +1,11 @@
+# Archivos generados
+dist/
+.build-tools/
+.dist-build.*/
+
+# Archivos del sistema
+.DS_Store
+
+# Dependencias
+node_modules/
+/_private

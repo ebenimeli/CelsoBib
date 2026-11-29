@@ -1,0 +1,2176 @@
+{
+  "format": "EvalReport",
+  "schemaVersion": 1,
+  "appVersion": "1.2.0",
+  "projectId": "cac7a241-2b45-4dc4-b52a-b70aec5ddd64",
+  "createdAt": "2026-11-29T15:54:37.124Z",
+  "updatedAt": "2026-11-29T15:54:37.125Z",
+  "metadata": {
+    "name": "Proyecto de demostración",
+    "center": "Centro de ejemplo",
+    "year": "2026–2027",
+    "stage": "ESO",
+    "course": "2.º",
+    "group": "B",
+    "tutor": ""
+  },
+  "students": [
+    {
+      "id": "2ebb407e-d476-447a-b9ea-a76ac2047ebc",
+      "original": "Alba, Alex",
+      "name": "Alba, Alex",
+      "externalId": null
+    },
+    {
+      "id": "8ddcac9b-f151-4c5f-a8a4-0a213bf2a35d",
+      "original": "Campos, Dani",
+      "name": "Campos, Dani",
+      "externalId": null
+    },
+    {
+      "id": "4b6d94f6-5fec-4a5e-8161-b1a1645ee26f",
+      "original": "Costa, Noa",
+      "name": "Costa, Noa",
+      "externalId": null
+    },
+    {
+      "id": "f52329fb-4322-4faa-ba17-58b2d37af7ef",
+      "original": "Díaz, Pau",
+      "name": "Díaz, Pau",
+      "externalId": null
+    },
+    {
+      "id": "5dfd893f-99fd-43e4-865e-73977d8d97d8",
+      "original": "Ferrer, Ari",
+      "name": "Ferrer, Ari",
+      "externalId": null
+    },
+    {
+      "id": "ab3c7663-33b7-4c50-b816-ecdd3f61b666",
+      "original": "García, Sam",
+      "name": "García, Sam",
+      "externalId": null
+    },
+    {
+      "id": "6b0f5f1d-1c80-461a-a008-9a28879543d2",
+      "original": "López, Cris",
+      "name": "López, Cris",
+      "externalId": null
+    },
+    {
+      "id": "3935e7df-34bb-4fe1-84cf-a99cf475df1e",
+      "original": "Marín, Biel",
+      "name": "Marín, Biel",
+      "externalId": null
+    },
+    {
+      "id": "6d29f9e9-66ba-47d1-bab5-7e3f6c80a7c0",
+      "original": "Navarro, Álex",
+      "name": "Navarro, Álex",
+      "externalId": null
+    },
+    {
+      "id": "e5233433-9938-47c1-9277-92ee29111468",
+      "original": "Pérez, Toni",
+      "name": "Pérez, Toni",
+      "externalId": null
+    },
+    {
+      "id": "c87087c9-f396-48d4-b9f1-914ad5a60940",
+      "original": "Roca, Jan",
+      "name": "Roca, Jan",
+      "externalId": null
+    },
+    {
+      "id": "773f54d7-2a56-4440-b8f8-dada808cc9c7",
+      "original": "Vidal, Kai",
+      "name": "Vidal, Kai",
+      "externalId": null
+    }
+  ],
+  "subjects": [
+    {
+      "id": "f9dc02e2-e403-4ac2-8251-d25ad35210b2",
+      "name": "Matemáticas",
+      "original": "Matemáticas",
+      "code": "MAT"
+    },
+    {
+      "id": "99cdf662-1f62-4160-a8e9-7c96f1aad1e6",
+      "name": "Lengua Castellana y Literatura",
+      "original": "Lengua Castellana y Literatura",
+      "code": "LCL"
+    },
+    {
+      "id": "d7620ff0-19a0-4ed0-aa96-e086a022492e",
+      "name": "Lengua Extranjera",
+      "original": "Lengua Extranjera",
+      "code": "LE"
+    },
+    {
+      "id": "12fcd562-6d55-499b-859a-ff7a02650541",
+      "name": "Geografía e Historia",
+      "original": "Geografía e Historia",
+      "code": "GH"
+    },
+    {
+      "id": "df540c2c-b4f7-4f40-8aa3-938ce527d639",
+      "name": "Biología y Geología",
+      "original": "Biología y Geología",
+      "code": "BG"
+    },
+    {
+      "id": "61f6c647-2cbf-47aa-b997-a166f0a856c4",
+      "name": "Tecnología y Digitalización",
+      "original": "Tecnología y Digitalización",
+      "code": "TD"
+    },
+    {
+      "id": "ba215592-6604-41f7-b78e-3a92b956bc5e",
+      "name": "Educación Física",
+      "original": "Educación Física",
+      "code": "EF"
+    },
+    {
+      "id": "843d71fa-72ca-4343-a239-1ecb6be6153e",
+      "name": "Música",
+      "original": "Música",
+      "code": "MUS"
+    }
+  ],
+  "evaluations": {
+    "1": {
+      "id": 1,
+      "filename": "demo_1.xlsx",
+      "sheet": "Evaluación",
+      "studentIds": [
+        "2ebb407e-d476-447a-b9ea-a76ac2047ebc",
+        "8ddcac9b-f151-4c5f-a8a4-0a213bf2a35d",
+        "4b6d94f6-5fec-4a5e-8161-b1a1645ee26f",
+        "f52329fb-4322-4faa-ba17-58b2d37af7ef",
+        "5dfd893f-99fd-43e4-865e-73977d8d97d8",
+        "ab3c7663-33b7-4c50-b816-ecdd3f61b666",
+        "6b0f5f1d-1c80-461a-a008-9a28879543d2",
+        "3935e7df-34bb-4fe1-84cf-a99cf475df1e",
+        "6d29f9e9-66ba-47d1-bab5-7e3f6c80a7c0",
+        "e5233433-9938-47c1-9277-92ee29111468",
+        "c87087c9-f396-48d4-b9f1-914ad5a60940",
+        "773f54d7-2a56-4440-b8f8-dada808cc9c7"
+      ],
+      "subjectIds": [
+        "f9dc02e2-e403-4ac2-8251-d25ad35210b2",
+        "99cdf662-1f62-4160-a8e9-7c96f1aad1e6",
+        "d7620ff0-19a0-4ed0-aa96-e086a022492e",
+        "12fcd562-6d55-499b-859a-ff7a02650541",
+        "df540c2c-b4f7-4f40-8aa3-938ce527d639",
+        "61f6c647-2cbf-47aa-b997-a166f0a856c4",
+        "ba215592-6604-41f7-b78e-3a92b956bc5e",
+        "843d71fa-72ca-4343-a239-1ecb6be6153e"
+      ],
+      "records": {
+        "2ebb407e-d476-447a-b9ea-a76ac2047ebc": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 2.8,
+              "value": 2.8,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 3.4,
+              "value": 3.4,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 4,
+              "value": 4,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 3.7,
+              "value": 3.7,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 4.3,
+              "value": 4.3,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 4.9,
+              "value": 4.9,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 4.6,
+              "value": 4.6,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 5.2,
+              "value": 5.2,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 1,
+            "importMean": null,
+            "importFail": null,
+            "partial": 0,
+            "center": 1,
+            "subjectAbs": 1
+          },
+          "originalName": "Alba, Alex"
+        },
+        "8ddcac9b-f151-4c5f-a8a4-0a213bf2a35d": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 3.8,
+              "value": 3.8,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 4.4,
+              "value": 4.4,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 4.1,
+              "value": 4.1,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 4.7,
+              "value": 4.7,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 5.3,
+              "value": 5.3,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 5,
+              "value": 5,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 5.6,
+              "value": 5.6,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 6.2,
+              "value": 6.2,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 1,
+            "center": 2,
+            "subjectAbs": 3
+          },
+          "originalName": "Campos, Dani"
+        },
+        "4b6d94f6-5fec-4a5e-8161-b1a1645ee26f": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 4.8,
+              "value": 4.8,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 4.5,
+              "value": 4.5,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 5.1,
+              "value": 5.1,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 5.7,
+              "value": 5.7,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 5.4,
+              "value": 5.4,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 6,
+              "value": 6,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 6.6,
+              "value": 6.6,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 6.3,
+              "value": 6.3,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 2,
+            "center": 3,
+            "subjectAbs": 5
+          },
+          "originalName": "Costa, Noa"
+        },
+        "f52329fb-4322-4faa-ba17-58b2d37af7ef": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 4.9,
+              "value": 4.9,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 5.5,
+              "value": 5.5,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 6.1,
+              "value": 6.1,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 5.8,
+              "value": 5.8,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 6.4,
+              "value": 6.4,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 7,
+              "value": 7,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 6.7,
+              "value": 6.7,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 7.3,
+              "value": 7.3,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 0,
+            "center": 4,
+            "subjectAbs": 7
+          },
+          "originalName": "Díaz, Pau"
+        },
+        "5dfd893f-99fd-43e4-865e-73977d8d97d8": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 5.9,
+              "value": 5.9,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 6.5,
+              "value": 6.5,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 6.2,
+              "value": 6.2,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 6.8,
+              "value": 6.8,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 7.4,
+              "value": 7.4,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 7.1,
+              "value": 7.1,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": null,
+              "value": null,
+              "state": "missing"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 8.3,
+              "value": 8.3,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 1,
+            "center": 0,
+            "subjectAbs": 9
+          },
+          "originalName": "Ferrer, Ari"
+        },
+        "ab3c7663-33b7-4c50-b816-ecdd3f61b666": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 6.9,
+              "value": 6.9,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 6.6,
+              "value": 6.6,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 7.2,
+              "value": 7.2,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": null,
+              "value": null,
+              "state": "missing"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 7.5,
+              "value": 7.5,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 8.1,
+              "value": 8.1,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 8.7,
+              "value": 8.7,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 8.4,
+              "value": 8.4,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 1,
+            "importMean": null,
+            "importFail": null,
+            "partial": 2,
+            "center": 1,
+            "subjectAbs": 11
+          },
+          "originalName": "García, Sam"
+        },
+        "6b0f5f1d-1c80-461a-a008-9a28879543d2": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": null,
+              "value": null,
+              "state": "missing"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 7.6,
+              "value": 7.6,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 8.2,
+              "value": 8.2,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 7.9,
+              "value": 7.9,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 8.5,
+              "value": 8.5,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 9.1,
+              "value": 9.1,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 8.8,
+              "value": 8.8,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 9.4,
+              "value": 9.4,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 0,
+            "center": 2,
+            "subjectAbs": 1
+          },
+          "originalName": "López, Cris"
+        },
+        "3935e7df-34bb-4fe1-84cf-a99cf475df1e": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 8,
+              "value": 8,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 8.6,
+              "value": 8.6,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 8.3,
+              "value": 8.3,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 8.9,
+              "value": 8.9,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 9.5,
+              "value": 9.5,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 9.2,
+              "value": 9.2,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 3.3,
+              "value": 3.3,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 3.9,
+              "value": 3.9,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 1,
+            "center": 3,
+            "subjectAbs": 3
+          },
+          "originalName": "Marín, Biel"
+        },
+        "6d29f9e9-66ba-47d1-bab5-7e3f6c80a7c0": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 9,
+              "value": 9,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 8.7,
+              "value": 8.7,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 9.3,
+              "value": 9.3,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 3.4,
+              "value": 3.4,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 3.1,
+              "value": 3.1,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 3.7,
+              "value": 3.7,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 4.3,
+              "value": 4.3,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 4,
+              "value": 4,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 2,
+            "center": 4,
+            "subjectAbs": 5
+          },
+          "originalName": "Navarro, Álex"
+        },
+        "e5233433-9938-47c1-9277-92ee29111468": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 9.1,
+              "value": 9.1,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 3.2,
+              "value": 3.2,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 3.8,
+              "value": 3.8,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 3.5,
+              "value": 3.5,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 4.1,
+              "value": 4.1,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 4.7,
+              "value": 4.7,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 4.4,
+              "value": 4.4,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 5,
+              "value": 5,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 0,
+            "center": 0,
+            "subjectAbs": 7
+          },
+          "originalName": "Pérez, Toni"
+        },
+        "c87087c9-f396-48d4-b9f1-914ad5a60940": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 3.6,
+              "value": 3.6,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 4.2,
+              "value": 4.2,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 3.9,
+              "value": 3.9,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 4.5,
+              "value": 4.5,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 5.1,
+              "value": 5.1,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 4.8,
+              "value": 4.8,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 5.4,
+              "value": 5.4,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": null,
+              "value": null,
+              "state": "missing"
+            }
+          },
+          "admin": {
+            "pending": 1,
+            "importMean": null,
+            "importFail": null,
+            "partial": 1,
+            "center": 1,
+            "subjectAbs": 9
+          },
+          "originalName": "Roca, Jan"
+        },
+        "773f54d7-2a56-4440-b8f8-dada808cc9c7": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 4.6,
+              "value": 4.6,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 4.3,
+              "value": 4.3,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 4.9,
+              "value": 4.9,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 5.5,
+              "value": 5.5,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": null,
+              "value": null,
+              "state": "missing"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 5.8,
+              "value": 5.8,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 6.4,
+              "value": 6.4,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 6.1,
+              "value": 6.1,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 2,
+            "center": 2,
+            "subjectAbs": 11
+          },
+          "originalName": "Vidal, Kai"
+        }
+      },
+      "warnings": [],
+      "importedAt": "2026-11-29T15:54:37.125Z"
+    },
+    "2": {
+      "id": 2,
+      "filename": "demo_2.xlsx",
+      "sheet": "Evaluación",
+      "studentIds": [
+        "2ebb407e-d476-447a-b9ea-a76ac2047ebc",
+        "8ddcac9b-f151-4c5f-a8a4-0a213bf2a35d",
+        "4b6d94f6-5fec-4a5e-8161-b1a1645ee26f",
+        "f52329fb-4322-4faa-ba17-58b2d37af7ef",
+        "5dfd893f-99fd-43e4-865e-73977d8d97d8",
+        "ab3c7663-33b7-4c50-b816-ecdd3f61b666",
+        "6b0f5f1d-1c80-461a-a008-9a28879543d2",
+        "3935e7df-34bb-4fe1-84cf-a99cf475df1e",
+        "6d29f9e9-66ba-47d1-bab5-7e3f6c80a7c0",
+        "e5233433-9938-47c1-9277-92ee29111468",
+        "c87087c9-f396-48d4-b9f1-914ad5a60940",
+        "773f54d7-2a56-4440-b8f8-dada808cc9c7"
+      ],
+      "subjectIds": [
+        "f9dc02e2-e403-4ac2-8251-d25ad35210b2",
+        "99cdf662-1f62-4160-a8e9-7c96f1aad1e6",
+        "d7620ff0-19a0-4ed0-aa96-e086a022492e",
+        "12fcd562-6d55-499b-859a-ff7a02650541",
+        "df540c2c-b4f7-4f40-8aa3-938ce527d639",
+        "61f6c647-2cbf-47aa-b997-a166f0a856c4",
+        "ba215592-6604-41f7-b78e-3a92b956bc5e",
+        "843d71fa-72ca-4343-a239-1ecb6be6153e"
+      ],
+      "records": {
+        "2ebb407e-d476-447a-b9ea-a76ac2047ebc": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 2.9,
+              "value": 2.9,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 3.8,
+              "value": 3.8,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 4.6,
+              "value": 4.6,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 3.7,
+              "value": 3.7,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 4.6,
+              "value": 4.6,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 5.5,
+              "value": 5.5,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 4.7,
+              "value": 4.7,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 5.6,
+              "value": 5.6,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 1,
+            "importMean": null,
+            "importFail": null,
+            "partial": 0,
+            "center": 2,
+            "subjectAbs": 2
+          },
+          "originalName": "Alba, Alex"
+        },
+        "8ddcac9b-f151-4c5f-a8a4-0a213bf2a35d": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 4.1,
+              "value": 4.1,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 5,
+              "value": 5,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 4.2,
+              "value": 4.2,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 5.1,
+              "value": 5.1,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 5.9,
+              "value": 5.9,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 5.1,
+              "value": 5.1,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 5.9,
+              "value": 5.9,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 6.9,
+              "value": 6.9,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 1,
+            "center": 3,
+            "subjectAbs": 4
+          },
+          "originalName": "Campos, Dani"
+        },
+        "4b6d94f6-5fec-4a5e-8161-b1a1645ee26f": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 5.4,
+              "value": 5.4,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 4.6,
+              "value": 4.6,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 5.4,
+              "value": 5.4,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 6.4,
+              "value": 6.4,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 5.5,
+              "value": 5.5,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 6.4,
+              "value": 6.4,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 7.3,
+              "value": 7.3,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 6.4,
+              "value": 6.4,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 2,
+            "center": 4,
+            "subjectAbs": 6
+          },
+          "originalName": "Costa, Noa"
+        },
+        "f52329fb-4322-4faa-ba17-58b2d37af7ef": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 5,
+              "value": 5,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 5.9,
+              "value": 5.9,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 6.8,
+              "value": 6.8,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 5.9,
+              "value": 5.9,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 6.8,
+              "value": 6.8,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 7.7,
+              "value": 7.7,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 6.8,
+              "value": 6.8,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 7.7,
+              "value": 7.7,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 0,
+            "center": 0,
+            "subjectAbs": 8
+          },
+          "originalName": "Díaz, Pau"
+        },
+        "5dfd893f-99fd-43e4-865e-73977d8d97d8": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 6.3,
+              "value": 6.3,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 7.2,
+              "value": 7.2,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 6.3,
+              "value": 6.3,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 7.2,
+              "value": 7.2,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 8,
+              "value": 8,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": null,
+              "value": null,
+              "state": "missing"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 8,
+              "value": 8,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 9,
+              "value": 9,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 1,
+            "center": 1,
+            "subjectAbs": 10
+          },
+          "originalName": "Ferrer, Ari"
+        },
+        "ab3c7663-33b7-4c50-b816-ecdd3f61b666": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 7.5,
+              "value": 7.5,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 6.7,
+              "value": 6.7,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": null,
+              "value": null,
+              "state": "missing"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 8.5,
+              "value": 8.5,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 7.6,
+              "value": 7.6,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 8.5,
+              "value": 8.5,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 9.4,
+              "value": 9.4,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 8.5,
+              "value": 8.5,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 1,
+            "importMean": null,
+            "importFail": null,
+            "partial": 2,
+            "center": 2,
+            "subjectAbs": 0
+          },
+          "originalName": "García, Sam"
+        },
+        "6b0f5f1d-1c80-461a-a008-9a28879543d2": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 7.1,
+              "value": 7.1,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 8,
+              "value": 8,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 8.9,
+              "value": 8.9,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 8,
+              "value": 8,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 8.9,
+              "value": 8.9,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 9.8,
+              "value": 9.8,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 8.9,
+              "value": 8.9,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 9.8,
+              "value": 9.8,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 0,
+            "center": 3,
+            "subjectAbs": 2
+          },
+          "originalName": "López, Cris"
+        },
+        "3935e7df-34bb-4fe1-84cf-a99cf475df1e": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 8.4,
+              "value": 8.4,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 9.3,
+              "value": 9.3,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 8.4,
+              "value": 8.4,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 9.3,
+              "value": 9.3,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 10,
+              "value": 10,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 9.3,
+              "value": 9.3,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 3.7,
+              "value": 3.7,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 4.6,
+              "value": 4.6,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 1,
+            "center": 4,
+            "subjectAbs": 4
+          },
+          "originalName": "Marín, Biel"
+        },
+        "6d29f9e9-66ba-47d1-bab5-7e3f6c80a7c0": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 9.6,
+              "value": 9.6,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 8.8,
+              "value": 8.8,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 9.7,
+              "value": 9.7,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 4.1,
+              "value": 4.1,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 3.2,
+              "value": 3.2,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 4.1,
+              "value": 4.1,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 4.9,
+              "value": 4.9,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 4.1,
+              "value": 4.1,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 2,
+            "center": 0,
+            "subjectAbs": 6
+          },
+          "originalName": "Navarro, Álex"
+        },
+        "e5233433-9938-47c1-9277-92ee29111468": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 9.2,
+              "value": 9.2,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 3.6,
+              "value": 3.6,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 4.5,
+              "value": 4.5,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 3.5,
+              "value": 3.5,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 4.4,
+              "value": 4.4,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 5.4,
+              "value": 5.4,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 4.5,
+              "value": 4.5,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 5.4,
+              "value": 5.4,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 0,
+            "center": 1,
+            "subjectAbs": 8
+          },
+          "originalName": "Pérez, Toni"
+        },
+        "c87087c9-f396-48d4-b9f1-914ad5a60940": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 4,
+              "value": 4,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 4.9,
+              "value": 4.9,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 4,
+              "value": 4,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 4.9,
+              "value": 4.9,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 5.7,
+              "value": 5.7,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 4.9,
+              "value": 4.9,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": null,
+              "value": null,
+              "state": "missing"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 6.7,
+              "value": 6.7,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 1,
+            "importMean": null,
+            "importFail": null,
+            "partial": 1,
+            "center": 2,
+            "subjectAbs": 10
+          },
+          "originalName": "Roca, Jan"
+        },
+        "773f54d7-2a56-4440-b8f8-dada808cc9c7": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 5.2,
+              "value": 5.2,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 4.4,
+              "value": 4.4,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 5.3,
+              "value": 5.3,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": null,
+              "value": null,
+              "state": "missing"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 5.3,
+              "value": 5.3,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 6.2,
+              "value": 6.2,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 7,
+              "value": 7,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 6.2,
+              "value": 6.2,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 2,
+            "center": 3,
+            "subjectAbs": 0
+          },
+          "originalName": "Vidal, Kai"
+        }
+      },
+      "warnings": [],
+      "importedAt": "2026-11-29T15:54:37.128Z"
+    },
+    "3": {
+      "id": 3,
+      "filename": "demo_3.xlsx",
+      "sheet": "Evaluación",
+      "studentIds": [
+        "2ebb407e-d476-447a-b9ea-a76ac2047ebc",
+        "8ddcac9b-f151-4c5f-a8a4-0a213bf2a35d",
+        "4b6d94f6-5fec-4a5e-8161-b1a1645ee26f",
+        "f52329fb-4322-4faa-ba17-58b2d37af7ef",
+        "5dfd893f-99fd-43e4-865e-73977d8d97d8",
+        "ab3c7663-33b7-4c50-b816-ecdd3f61b666",
+        "6b0f5f1d-1c80-461a-a008-9a28879543d2",
+        "3935e7df-34bb-4fe1-84cf-a99cf475df1e",
+        "6d29f9e9-66ba-47d1-bab5-7e3f6c80a7c0",
+        "e5233433-9938-47c1-9277-92ee29111468",
+        "c87087c9-f396-48d4-b9f1-914ad5a60940",
+        "773f54d7-2a56-4440-b8f8-dada808cc9c7"
+      ],
+      "subjectIds": [
+        "f9dc02e2-e403-4ac2-8251-d25ad35210b2",
+        "99cdf662-1f62-4160-a8e9-7c96f1aad1e6",
+        "d7620ff0-19a0-4ed0-aa96-e086a022492e",
+        "12fcd562-6d55-499b-859a-ff7a02650541",
+        "df540c2c-b4f7-4f40-8aa3-938ce527d639",
+        "61f6c647-2cbf-47aa-b997-a166f0a856c4",
+        "ba215592-6604-41f7-b78e-3a92b956bc5e",
+        "843d71fa-72ca-4343-a239-1ecb6be6153e"
+      ],
+      "records": {
+        "2ebb407e-d476-447a-b9ea-a76ac2047ebc": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 2.9,
+              "value": 2.9,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 4.1,
+              "value": 4.1,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 5.3,
+              "value": 5.3,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 3.8,
+              "value": 3.8,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 5,
+              "value": 5,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 6.2,
+              "value": 6.2,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 4.7,
+              "value": 4.7,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 5.9,
+              "value": 5.9,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 1,
+            "importMean": null,
+            "importFail": null,
+            "partial": 0,
+            "center": 3,
+            "subjectAbs": 3
+          },
+          "originalName": "Alba, Alex"
+        },
+        "8ddcac9b-f151-4c5f-a8a4-0a213bf2a35d": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 4.5,
+              "value": 4.5,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 5.7,
+              "value": 5.7,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 4.2,
+              "value": 4.2,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 5.4,
+              "value": 5.4,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 6.6,
+              "value": 6.6,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 5.1,
+              "value": 5.1,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 6.3,
+              "value": 6.3,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 7.5,
+              "value": 7.5,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 1,
+            "center": 4,
+            "subjectAbs": 5
+          },
+          "originalName": "Campos, Dani"
+        },
+        "4b6d94f6-5fec-4a5e-8161-b1a1645ee26f": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 6.1,
+              "value": 6.1,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 4.6,
+              "value": 4.6,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 5.8,
+              "value": 5.8,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 7,
+              "value": 7,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 5.5,
+              "value": 5.5,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 6.7,
+              "value": 6.7,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 7.9,
+              "value": 7.9,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 6.4,
+              "value": 6.4,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 2,
+            "center": 0,
+            "subjectAbs": 7
+          },
+          "originalName": "Costa, Noa"
+        },
+        "f52329fb-4322-4faa-ba17-58b2d37af7ef": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 5,
+              "value": 5,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 6.2,
+              "value": 6.2,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 7.4,
+              "value": 7.4,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 5.9,
+              "value": 5.9,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 7.1,
+              "value": 7.1,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 8.3,
+              "value": 8.3,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 6.8,
+              "value": 6.8,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": null,
+              "value": null,
+              "state": "missing"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 0,
+            "center": 1,
+            "subjectAbs": 9
+          },
+          "originalName": "Díaz, Pau"
+        },
+        "5dfd893f-99fd-43e4-865e-73977d8d97d8": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 6.6,
+              "value": 6.6,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 7.8,
+              "value": 7.8,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 6.3,
+              "value": 6.3,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 7.5,
+              "value": 7.5,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": null,
+              "value": null,
+              "state": "missing"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 7.2,
+              "value": 7.2,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 8.4,
+              "value": 8.4,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 9.6,
+              "value": 9.6,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 1,
+            "center": 2,
+            "subjectAbs": 11
+          },
+          "originalName": "Ferrer, Ari"
+        },
+        "ab3c7663-33b7-4c50-b816-ecdd3f61b666": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 8.2,
+              "value": 8.2,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": null,
+              "value": null,
+              "state": "missing"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 7.9,
+              "value": 7.9,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 9.1,
+              "value": 9.1,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 7.6,
+              "value": 7.6,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 8.8,
+              "value": 8.8,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 10,
+              "value": 10,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 8.5,
+              "value": 8.5,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 1,
+            "importMean": null,
+            "importFail": null,
+            "partial": 2,
+            "center": 3,
+            "subjectAbs": 1
+          },
+          "originalName": "García, Sam"
+        },
+        "6b0f5f1d-1c80-461a-a008-9a28879543d2": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 7.1,
+              "value": 7.1,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 8.3,
+              "value": 8.3,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 9.5,
+              "value": 9.5,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 8,
+              "value": 8,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 9.2,
+              "value": 9.2,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 10,
+              "value": 10,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 8.9,
+              "value": 8.9,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 10,
+              "value": 10,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 0,
+            "center": 4,
+            "subjectAbs": 3
+          },
+          "originalName": "López, Cris"
+        },
+        "3935e7df-34bb-4fe1-84cf-a99cf475df1e": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 8.7,
+              "value": 8.7,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 9.9,
+              "value": 9.9,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 8.4,
+              "value": 8.4,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 9.6,
+              "value": 9.6,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 10,
+              "value": 10,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 9.3,
+              "value": 9.3,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 4,
+              "value": 4,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 5.2,
+              "value": 5.2,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 1,
+            "center": 0,
+            "subjectAbs": 5
+          },
+          "originalName": "Marín, Biel"
+        },
+        "6d29f9e9-66ba-47d1-bab5-7e3f6c80a7c0": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 10,
+              "value": 10,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 8.8,
+              "value": 8.8,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 10,
+              "value": 10,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 4.7,
+              "value": 4.7,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 3.2,
+              "value": 3.2,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 4.4,
+              "value": 4.4,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 5.6,
+              "value": 5.6,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 4.1,
+              "value": 4.1,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 2,
+            "center": 1,
+            "subjectAbs": 7
+          },
+          "originalName": "Navarro, Álex"
+        },
+        "e5233433-9938-47c1-9277-92ee29111468": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 9.2,
+              "value": 9.2,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 3.9,
+              "value": 3.9,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 5.1,
+              "value": 5.1,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 3.6,
+              "value": 3.6,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 4.8,
+              "value": 4.8,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 6,
+              "value": 6,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 4.5,
+              "value": 4.5,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 5.7,
+              "value": 5.7,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 0,
+            "center": 2,
+            "subjectAbs": 9
+          },
+          "originalName": "Pérez, Toni"
+        },
+        "c87087c9-f396-48d4-b9f1-914ad5a60940": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 4.3,
+              "value": 4.3,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 5.5,
+              "value": 5.5,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": 4,
+              "value": 4,
+              "state": "graded"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 5.2,
+              "value": 5.2,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 6.4,
+              "value": 6.4,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": null,
+              "value": null,
+              "state": "missing"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 6.1,
+              "value": 6.1,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 7.3,
+              "value": 7.3,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 1,
+            "importMean": null,
+            "importFail": null,
+            "partial": 1,
+            "center": 3,
+            "subjectAbs": 11
+          },
+          "originalName": "Roca, Jan"
+        },
+        "773f54d7-2a56-4440-b8f8-dada808cc9c7": {
+          "grades": {
+            "f9dc02e2-e403-4ac2-8251-d25ad35210b2": {
+              "raw": 5.9,
+              "value": 5.9,
+              "state": "graded"
+            },
+            "99cdf662-1f62-4160-a8e9-7c96f1aad1e6": {
+              "raw": 4.4,
+              "value": 4.4,
+              "state": "graded"
+            },
+            "d7620ff0-19a0-4ed0-aa96-e086a022492e": {
+              "raw": null,
+              "value": null,
+              "state": "missing"
+            },
+            "12fcd562-6d55-499b-859a-ff7a02650541": {
+              "raw": 6.8,
+              "value": 6.8,
+              "state": "graded"
+            },
+            "df540c2c-b4f7-4f40-8aa3-938ce527d639": {
+              "raw": 5.3,
+              "value": 5.3,
+              "state": "graded"
+            },
+            "61f6c647-2cbf-47aa-b997-a166f0a856c4": {
+              "raw": 6.5,
+              "value": 6.5,
+              "state": "graded"
+            },
+            "ba215592-6604-41f7-b78e-3a92b956bc5e": {
+              "raw": 7.7,
+              "value": 7.7,
+              "state": "graded"
+            },
+            "843d71fa-72ca-4343-a239-1ecb6be6153e": {
+              "raw": 6.2,
+              "value": 6.2,
+              "state": "graded"
+            }
+          },
+          "admin": {
+            "pending": 0,
+            "importMean": null,
+            "importFail": null,
+            "partial": 2,
+            "center": 4,
+            "subjectAbs": 1
+          },
+          "originalName": "Vidal, Kai"
+        }
+      },
+      "warnings": [],
+      "importedAt": "2026-11-29T15:54:37.128Z"
+    }
+  },
+  "photos": {},
+  "tutorialRecords": {},
+  "academicSummaries": {},
+  "importMappings": {
+    "1": {},
+    "2": {},
+    "3": {}
+  },
+  "settings": {
+    "codes": {},
+    "meanSource": "calculated",
+    "decimals": 1,
+    "theme": "light",
+    "absenceType": "unknown",
+    "privacy": false,
+    "groupComparison": true
+  },
+  "reportSettings": {
+    "photos": true,
+    "names": true,
+    "group": false,
+    "attendance": true,
+    "summary": true,
+    "tutorial": false
+  },
+  "uiState": {}
+}
