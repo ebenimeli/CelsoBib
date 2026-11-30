@@ -3,7 +3,7 @@
  * Cambia solamente los valores indicados para adaptar su funcionamiento.
  */
 const CONFIG = Object.freeze({
-  testMode: true,              // true: abre los 24 días en cualquier fecha
+  testMode: false,              // true: abre los 24 días en cualquier fecha
   testDate: null,              // solo con testMode: "2026-12-13" para simular una fecha; null = fecha real
   calendarYear: 2026,          // año del Adviento que deseas mostrar
   timeZone: "Europe/Madrid",   // zona horaria para abrir cada ventana y encender las velas
