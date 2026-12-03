@@ -128,7 +128,7 @@ En `config.js`:
 - `timeZone: "Europe/Madrid"` fija la zona horaria de apertura y de encendido.
 - `animationsEnabled: true` permite las animaciones, incluidas las llamas (se respetan también las preferencias de movimiento reducido).
 
-Con `testMode: false` se conserva exactamente la lógica del proyecto original: durante diciembre solo se abre el día actual; los días anteriores y posteriores permanecen cerrados. La corona se actualiza al abrir la aplicación y cuando cambia la fecha (si la aplicación continúa abierta). Fuera del año configurado se muestra apagada. Cambiar el nivel educativo **no modifica las fechas ni el desbloqueo**.
+Con `testMode: false` se pueden abrir el día actual y todos los días anteriores, incluso si no se abrieron en su fecha. Los días futuros permanecen cerrados. A partir del 25 de diciembre del año configurado, las 24 ventanas permanecen disponibles. La corona se actualiza al abrir la aplicación y cuando cambia la fecha (si la aplicación continúa abierta). Fuera del año configurado se muestra apagada. Cambiar el nivel educativo **no modifica las fechas ni el desbloqueo**.
 
 ## Descargar el PDF
 
