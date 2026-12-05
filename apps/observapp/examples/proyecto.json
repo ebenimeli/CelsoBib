@@ -8,8 +8,8 @@
     "[9,null]"
   ],
   "name": "Ejemplo · 2.º ESO",
-  "created": "2026-12-05T12:50:25.400Z",
-  "modified": "2026-12-05T12:50:25.401Z",
+  "created": "2026-12-05T13:23:17.428Z",
+  "modified": "2026-12-05T13:23:17.428Z",
   "raw": {
     "students": "Alumno;1.1;1.2;2.1;2.3\nGARCÍA LÓPEZ, ANA;8,5;7;9;6\nMARTÍNEZ PÉREZ, PABLO;4;6;7,5;8\nDE LA TORRE, MARÍA;9;8;10;9\nVON BERG, LUCAS;0;;5;11\n",
     "criteria": "CR;5;7;9;10\n1.1;Necesita reforzar los conceptos básicos;Comprende los conceptos esenciales con ayuda;Comprende adecuadamente los conceptos trabajados;Domina los conceptos trabajados\n1.2;Debe mejorar la aplicación de los conocimientos;Aplica los conocimientos en situaciones sencillas;Aplica los conocimientos de forma adecuada;Aplica los conocimientos con autonomía\n2.1;Necesita ayuda para seleccionar información;Selecciona información con orientación;Selecciona información pertinente;Selecciona y contrasta información de forma autónoma\n2.3;Necesita reforzar la resolución de problemas;Resuelve problemas con ayuda;Resuelve problemas de forma adecuada;Resuelve problemas con autonomía y precisión\n",
@@ -37,7 +37,7 @@
         "2.1": 9,
         "2.3": 6
       },
-      "id": "b5f78cc9-12e9-4cfb-89d8-3e4fee3e7d26",
+      "id": "121dc607-7ff0-4a14-9196-b06fe561669b",
       "obs": {
         "text": "Comprende adecuadamente los conceptos trabajados. Aplica los conocimientos de forma adecuada. Selecciona y contrasta información de forma autónoma. Resuelve problemas con ayuda. Debe mejorar su organización.",
         "spans": [
@@ -111,7 +111,7 @@
         "2.1": 7.5,
         "2.3": 8
       },
-      "id": "d738534e-9a11-4349-8b4e-2b6728380ffa",
+      "id": "4b2e9c61-4987-4041-bb40-8b7dfec11452",
       "obs": {
         "text": "",
         "spans": [],
@@ -131,7 +131,7 @@
         "2.1": 10,
         "2.3": 9
       },
-      "id": "6003655a-1b23-4735-8582-bde8506aff24",
+      "id": "9dd1ae91-6259-44b5-a88d-ada15b87c6af",
       "obs": {
         "text": "",
         "spans": [],
@@ -150,7 +150,7 @@
         "2.1": 5,
         "2.3": 11
       },
-      "id": "934c44a7-f773-4469-a9ea-2fd77465bc33",
+      "id": "4949f553-1bcf-4807-b2ce-50e992c63086",
       "obs": {
         "text": "",
         "spans": [],
