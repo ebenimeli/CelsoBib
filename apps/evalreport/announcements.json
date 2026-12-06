@@ -1,0 +1,60 @@
+{
+  "enabled": true,
+  "settings": {
+    "title": "Bienvenido a EvalReport",
+    "subtitle": "Novedades e información de interés",
+    "delayAfterSplashMs": 2000,
+    "closeButtonDelayMs": 4000,
+    "showOncePerPageLoad": true
+  },
+  "announcements": [
+    {
+      "id": "bienvenida",
+      "enabled": true,
+      "type": "information",
+      "title": "EvalReport: mucho más que notas",
+      "text": "Explora la aplicación con los datos ficticios de ejemplo, analiza los resultados académicos y prepara tus sesiones de evaluación.",
+      "url": "https://www.ebenimeli.org/apps/evalreport",
+      "linkText": "Página de EvalReport",
+      "priority": 100,
+      "startDate": null,
+      "endDate": null
+    },
+    {
+      "id": "articulo",
+      "enabled": false,
+      "type": "article",
+      "title": "Artículo sobre EvalReport",
+      "text": "Añade el enlace directo al artículo antes de activar este anuncio.",
+      "url": null,
+      "linkText": "Más información",
+      "priority": 80,
+      "startDate": null,
+      "endDate": null
+    },
+    {
+      "id": "actualizacion",
+      "enabled": false,
+      "type": "update",
+      "title": "Nueva versión de EvalReport",
+      "text": "Edita este mensaje para anunciar las novedades de una versión.",
+      "url": null,
+      "linkText": "Más información",
+      "priority": 80,
+      "startDate": null,
+      "endDate": null
+    },
+    {
+      "id": "medios",
+      "enabled": false,
+      "type": "media",
+      "title": "EvalReport en los medios",
+      "text": "Añade una referencia confirmada antes de activar este anuncio.",
+      "url": null,
+      "linkText": "Más información",
+      "priority": 80,
+      "startDate": null,
+      "endDate": null
+    }
+  ]
+}
