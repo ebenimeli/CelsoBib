@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f9fd">
+  <title>Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="primary">
+        <div class="identity" aria-label="Draw lines and claim triangles">
+          <div class="symbol" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
+              <path d="M6 23L15 5L25 23H6Z" stroke="#9ba9c1" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M6 23L15 5" stroke="#2865e9" stroke-width="2.5"/>
+              <circle cx="15" cy="5" r="3.2" fill="#2865e9" stroke="white" stroke-width="1.5"/>
+              <circle cx="6" cy="23" r="3.2" fill="#24354e" stroke="white" stroke-width="1.5"/>
+              <circle cx="25" cy="23" r="3.2" fill="#e14c61" stroke="white" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="identity__words">
+            <div class="identity__title">Draw lines. Claim triangles.</div>
+            <div class="identity__subtitle">Close a triangle · Keep your turn</div>
+          </div>
+        </div>
+        <div class="scoreboard" aria-label="Scores and current turn">
+          <div id="bluePanel" class="score score--blue">
+            <span class="score__dot" aria-hidden="true"></span>
+            <div class="score__body">
+              <div class="score__label">Blue</div>
+              <div id="blueScore" class="score__value" aria-live="polite">0</div>
+              <div id="blueClockWrap" class="player-clock" hidden>
+                <span class="player-clock__caption">Time left</span>
+                <output id="blueClock" class="player-clock__time" role="timer" aria-label="Blue time remaining">03:00</output>
+              </div>
+            </div>
+          </div>
+          <div id="turnIndicator" class="turn" data-player="blue" aria-live="polite">
+            <span class="turn__eyebrow" id="turnEyebrow">Current turn</span>
+            <span class="turn__name" id="turnName">Blue's turn</span>
+          </div>
+          <div id="redPanel" class="score score--red">
+            <span class="score__dot" aria-hidden="true"></span>
+            <div class="score__body">
+              <div class="score__label">Red</div>
+              <div id="redScore" class="score__value" aria-live="polite">0</div>
+              <div id="redClockWrap" class="player-clock" hidden>
+                <span class="player-clock__caption">Time left</span>
+                <output id="redClock" class="player-clock__time" role="timer" aria-label="Red time remaining">03:00</output>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="settings">
+          <label class="control" for="pointCount">
+            <span class="control__label">Points</span>
+            <input id="pointCount" class="numeric" type="number" min="3" step="1" value="8" title="Points for the next new game">
+          </label>
+          <label class="checkbox" for="timerEnabled">
+            <input id="timerEnabled" type="checkbox"><span>Chess clocks</span>
+          </label>
+          <label class="control" for="timerMinutes">
+            <span class="control__label">Min / player</span>
+            <input id="timerMinutes" class="numeric" type="number" min="1" step="1" value="3" disabled title="Minutes for each player in the next new game">
+          </label>
+        </div>
+        <div class="actions">
+          <button id="restartButton" class="button" type="button" title="Restart with the same points">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2.5 6.2"/><path d="M3 4v7h7"/></svg>
+            Restart
+          </button>
+          <button id="newGameButton" class="button button--primary" type="button" title="Create a new random board">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            New game
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="board" class="board" aria-label="Interactive board: select two points to connect them">
+      <canvas id="canvas" aria-label="Points and lines on the board"></canvas>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      <div class="board-footer">
+        <div class="hint"><span class="hint-icon" aria-hidden="true">✦</span><span id="hintText">Connect two points. Close a triangle to keep your turn.</span></div>
+        <div class="connections">Lines <strong id="edgeCount">0</strong> / <strong id="edgeMax">28</strong></div>
+      </div>
+      <div id="overlay" class="overlay" hidden>
+        <section class="result" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+          <div class="result__symbol" aria-hidden="true">✦</div>
+          <div class="result__eyebrow">Final result</div>
+          <h1 id="resultTitle" class="result__title">Blue wins!</h1>
+          <p id="resultSubtitle" class="result__subtitle">All possible lines have been drawn.</p>
+          <div class="result__scores">
+            <div class="result__score blue">Blue<strong id="finalBlue">0</strong></div>
+            <div class="result__score red">Red<strong id="finalRed">0</strong></div>
+          </div>
+          <button id="playAgainButton" type="button" class="button button--primary">Play again · New board</button>
+        </section>
+      </div>
+    </main>
+  </div>
+    <script src="script.js" defer></script>
+</body>
+</html>
