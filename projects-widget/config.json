@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "content": {"message":"Más proyectos","subtitle":"","url":"https://www.ebenimeli.org/projects/","image":"avatar.png","openInNewTab":true,"showLinkIcon":true,"showCloseButton":true},
+  "position": {"corner":"bottom-right","offsetX":24,"offsetY":24,"zIndex":10000},
+  "appearance": {"theme":"auto","background":"#ffffff","textColor":"#222222","borderColor":"#e5e5e5","darkBackground":"#252527","darkTextColor":"#f5f5f5","darkBorderColor":"#454548","fontFamily":"system-ui, sans-serif","fontSize":14,"fontWeight":500,"imageSize":36,"borderRadius":16,"padding":12,"maxWidth":280,"shadow":true,"opacity":1},
+  "timing": {"mode":"once","initialDelay":8,"visibleDuration":12,"repeatInterval":120,"maxAppearancesPerPage":1,"maxAppearancesPerSession":3,"minVisitInterval":0,"pauseOnHover":true},
+  "animation": {"entrance":"slide-fade","exit":"fade","duration":400,"easing":"ease-out","hoverEffect":true},
+  "dismiss": {"mode":"session","durationHours":24}
+}
