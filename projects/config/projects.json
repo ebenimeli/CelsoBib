@@ -11,5 +11,7 @@
   {"id":"blog","title":"La ventana digital","description":"Anotaciones y reflexiones personales.","image":"ventana-digital.jpg","url":"https://ebenimeli.substack.com/","category":"blogs","visibility":"public","active":true,"order":150},
   {"id":"rubrica","title":"Rúbrica","description":"Herramienta digital para la evaluación mediante rúbricas.","image":"rubrica.png","url":"https://www.ebenimeli.org/apps/rubrica/","category": ["edu","apps"],"visibility":"public","active":true,"order":160},
   {"id":"web-personal","title":"Web personal","description":"Proyectos, publicaciones y trayectoria personal y profesional.","image":"ebenimeliweb.png","url":"https://www.ebenimeli.org/","category":["blogs","otros"],"visibility":"public","active":true,"order":170},
-  {"id":"marcelinohoy","title":"MarcelinoHoy","description":"Información diaria, espiritualidad y actualidad de la comunidad marista.","image":"marcelinohoy.png","url":"https://www.ebenimeli.org/pages/marcelinobot.html","category":["apps","edu"],"visibility":"private","active":true,"order":180}
+  {"id":"marcelinohoy","title":"MarcelinoHoy","description":"Información diaria, espiritualidad y actualidad de la comunidad marista.","image":"marcelinohoy.png","url":"https://www.ebenimeli.org/pages/marcelinobot.html","category":["apps","edu"],"visibility":"private","active":true,"order":180},
+  {"id":"triagles","title":"Triangle Game","description":"Juego de estrategia geométrica cuyo objetivo es cerrar el mayor número de triángulos.","image":"triangles.png","url":"https://www.ebenimeli.org/apps/triangles","category":["apps","otros"],"visibility":"public","active":true,"order":180}
+
 ]
