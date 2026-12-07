@@ -138,3 +138,37 @@
       *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
     }
 
+
+/* Match the original cards and controls for game setup and new states. */
+.mode-select { height:36px; border:1px solid #dce2ed; border-radius:9px; background:#fff; color:var(--ink); font:inherit; font-size:12px; font-weight:750; padding:4px 8px; max-width:100%; }
+.mode-select:focus-visible { outline:3px solid #a6c2ff; outline-offset:3px; }
+.score.is-clock-expired .player-clock { background:#f0f2f7; border-color:#dce2ed; }
+.score.is-clock-expired .player-clock__time { color:#8792a7; }
+.result__score small { display:block; font-size:11px; margin-top:5px; }
+.result__score small[hidden], .result-secondary[hidden] { display:none; }
+.result-secondary { margin-top:8px; }
+.overlay { overflow:auto; }
+.setup-dialog { width:min(calc(100% - 28px),440px); max-height:calc(100dvh - 28px); overflow:auto; border:1px solid #e4eaf3; border-radius:22px; padding:26px; color:var(--ink); box-shadow:0 22px 65px rgba(28,44,78,.16); }
+.setup-dialog::backdrop { background:rgba(242,245,252,.82); backdrop-filter:blur(5px); }
+.setup-dialog .result__subtitle { line-height:1.55; margin-bottom:18px; }
+.mode-options { border:0; margin:0 0 16px; padding:0; display:grid; gap:8px; }
+.mode-options legend { font-size:12px; font-weight:800; margin-bottom:9px; color:var(--muted); }
+.mode-options label { display:flex; align-items:center; gap:10px; padding:12px; border:1px solid #dce2ed; border-radius:12px; cursor:pointer; }
+.mode-options label:has(input:checked) { background:var(--blue-soft); border-color:#a6bffb; }
+.mode-options input { accent-color:var(--blue); }
+.mode-options strong,.mode-options small { display:block; }
+.mode-options strong { font-size:13px; }
+.mode-options small,.setup-note { font-size:12px; color:var(--muted); line-height:1.4; }
+.setup-settings { display:flex; flex-wrap:wrap; align-items:center; gap:10px 15px; }
+.setup-settings .control { font-size:12px; font-weight:700; }
+.setup-dialog .button { width:100%; height:43px; }
+.setup-note { margin:14px 0 17px; }
+.toast { white-space:normal; max-width:calc(100% - 28px); width:max-content; text-align:center; }
+@media (max-width:670px) { .settings { width:100%; } .mode-select { font-size:11px; } .turn__name { white-space:normal; text-align:center; } .score__label { letter-spacing:.5px; } }
+@media (max-height:520px) { .result { padding:15px; } .result__scores { margin-bottom:10px; } .result__subtitle { margin-bottom:10px; } .overlay { place-items:start center; } }
+@media (max-width:380px) {
+  .settings .control__label { display:inline; }
+  .settings label[for="gameMode"] .control__label { display:none; }
+  .settings { gap:8px; }
+  .turn__eyebrow { letter-spacing:.6px; }
+}

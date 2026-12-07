@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f7f9fd">
-  <title>Game</title>
+  <title>Triangle Game</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -30,7 +30,7 @@
           <div id="bluePanel" class="score score--blue">
             <span class="score__dot" aria-hidden="true"></span>
             <div class="score__body">
-              <div class="score__label">Blue</div>
+              <div id="blueLabel" class="score__label">Blue</div>
               <div id="blueScore" class="score__value" aria-live="polite">0</div>
               <div id="blueClockWrap" class="player-clock" hidden>
                 <span class="player-clock__caption">Time left</span>
@@ -45,7 +45,7 @@
           <div id="redPanel" class="score score--red">
             <span class="score__dot" aria-hidden="true"></span>
             <div class="score__body">
-              <div class="score__label">Red</div>
+              <div id="redLabel" class="score__label">Red</div>
               <div id="redScore" class="score__value" aria-live="polite">0</div>
               <div id="redClockWrap" class="player-clock" hidden>
                 <span class="player-clock__caption">Time left</span>
@@ -57,6 +57,11 @@
       </div>
       <div class="controls">
         <div class="settings">
+          <label class="control" for="gameMode"><span class="control__label">Mode</span>
+            <select id="gameMode" class="mode-select" aria-label="Game mode for the next new game">
+              <option value="human">Player vs player</option><option value="computer">Player vs computer</option>
+            </select>
+          </label>
           <label class="control" for="pointCount">
             <span class="control__label">Points</span>
             <input id="pointCount" class="numeric" type="number" min="3" step="1" value="8" title="Points for the next new game">
@@ -85,8 +90,8 @@
       <canvas id="canvas" aria-label="Points and lines on the board"></canvas>
       <div id="toast" class="toast" role="status" aria-live="polite"></div>
       <div class="board-footer">
-        <div class="hint"><span class="hint-icon" aria-hidden="true">✦</span><span id="hintText">Connect two points. Close a triangle to keep your turn.</span></div>
-        <div class="connections">Lines <strong id="edgeCount">0</strong> / <strong id="edgeMax">28</strong></div>
+        <div class="hint"><span class="hint-icon" aria-hidden="true">✦</span><span id="hintText">Connect two points without crossing lines. Close a triangle to keep your turn.</span></div>
+        <div class="connections">Lines <strong id="edgeCount">0</strong> · Available <strong id="edgeMax">0</strong></div>
       </div>
       <div id="overlay" class="overlay" hidden>
         <section class="result" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
@@ -95,14 +100,35 @@
           <h1 id="resultTitle" class="result__title">Blue wins!</h1>
           <p id="resultSubtitle" class="result__subtitle">All possible lines have been drawn.</p>
           <div class="result__scores">
-            <div class="result__score blue">Blue<strong id="finalBlue">0</strong></div>
-            <div class="result__score red">Red<strong id="finalRed">0</strong></div>
+            <div class="result__score blue"><span id="finalBlueLabel">Blue</span><strong id="finalBlue">0</strong><small id="finalBlueTime" hidden></small></div>
+            <div class="result__score red"><span id="finalRedLabel">Red</span><strong id="finalRed">0</strong><small id="finalRedTime" hidden></small></div>
           </div>
           <button id="playAgainButton" type="button" class="button button--primary">Play again · New board</button>
+        <button id="resultSettingsButton" type="button" class="button result-secondary">Change settings</button>
         </section>
       </div>
     </main>
   </div>
-    <script src="script.js" defer></script>
+  <dialog id="setupDialog" class="setup-dialog" aria-labelledby="setupTitle">
+    <form id="setupForm">
+      <div class="result__eyebrow">Triangle Game</div>
+      <h1 id="setupTitle" class="result__title">New game</h1>
+      <p class="result__subtitle">Close the most triangles to win. Lines must not cross. Closing a triangle earns another turn.</p>
+      <fieldset class="mode-options"><legend>Choose your opponent</legend>
+        <label><input type="radio" name="setupMode" value="human" checked><span><strong>Player vs player</strong><small>Two players, one device</small></span></label>
+        <label><input type="radio" name="setupMode" value="computer"><span><strong>Player vs computer</strong><small>You play Blue</small></span></label>
+      </fieldset>
+      <div class="setup-settings">
+        <label class="control" for="setupPoints"><span>Points</span><input id="setupPoints" class="numeric" type="number" min="3" step="1" value="8" required></label>
+        <label class="checkbox"><input id="setupTimed" type="checkbox"><span>Chess clocks</span></label>
+        <label class="control" for="setupMinutes"><span>Min / player</span><input id="setupMinutes" class="numeric" type="number" min="1" step="1" value="3" disabled required></label>
+      </div>
+      <p class="setup-note">If one clock runs out, the other player can continue. The score decides the winner.</p>
+      <button class="button button--primary" type="submit">Start game</button>
+      <button id="cancelSetup" class="button result-secondary" type="button" hidden>Cancel</button>
+    </form>
+  </dialog>
+  <script src="rules.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
 </html>

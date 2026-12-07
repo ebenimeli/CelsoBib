@@ -21,12 +21,21 @@
     const ctx = dom.canvas.getContext('2d');
     const COLORS = ['#2865e9', '#e14c61'];
     const NAMES = ['Blue', 'Red'];
+    const R = TriangleRules;
+    const playerName = player => state.mode === 'computer' ? (player === 0 ? 'You' : 'Computer') : NAMES[player];
+    const machineTurn = () => !state.finished && state.mode === 'computer' && state.currentPlayer === 1;
+    const inputBlocked = () => !state.started || state.finished || machineTurn() || $('setupDialog').open;
     const DOT_RADIUS = 6.8;
     const HIT_RADIUS = 22;
     const MIN_POINTS = 3;
     const REDUCED_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)');
 
     const state = {
+      started: false,
+      mode: 'human',
+      moves: new Map(),
+      aiTimeout: null,
+      generation: 0,
       points: [],                 // {id,u,v} with coordinates in [0, 1]
       edges: new Map(),           // canonical 'a:b' -> {a,b,owner}
       triangles: new Map(),       // canonical 'a:b:c' -> {ids,owner,createdAt}
@@ -58,23 +67,21 @@
       return Number.isSafeInteger(num) ? Math.max(min, num) : fallback;
     }
 
-    function edgeKey(a, b) {
-      return a < b ? `${a}:${b}` : `${b}:${a}`;
-    }
-
-    function triangleKey(a, b, c) {
-      return [a, b, c].sort((x, y) => x - y).join(':');
-    }
-
     function canvasMargin() {
       return Math.max(20, Math.min(45, state.width * .075, state.height * .075));
+    }
+
+    function innerHeight() {
+      // Keep the footer outside the playable area, including on narrow screens.
+      const bottom = Math.max(canvasMargin(), Math.min(state.height * .38, state.width <= 670 ? 82 : 70));
+      return Math.max(1, state.height - canvasMargin() - bottom);
     }
 
     function pointPixel(idOrPoint) {
       const p = typeof idOrPoint === 'number' ? state.points[idOrPoint] : idOrPoint;
       const m = canvasMargin();
       return {x: m + p.u * Math.max(1, state.width - m * 2),
-              y: m + p.v * Math.max(1, state.height - m * 2)};
+              y: m + p.v * innerHeight()};
     }
 
     // Generate points with minimum spacing and reject near-collinear triples.
@@ -86,7 +93,7 @@
         // Small random offsets avoid regular alignments, but the available
         // visual space necessarily limits how far apart many points can be.
         const areaW = Math.max(1, state.width - 2 * canvasMargin());
-        const areaH = Math.max(1, state.height - 2 * canvasMargin());
+        const areaH = innerHeight();
         const cols = Math.max(1, Math.ceil(Math.sqrt(count * areaW / areaH)));
         const rows = Math.ceil(count / cols);
         const slots = Array.from({length: cols * rows}, (_, i) => i);
@@ -107,7 +114,7 @@
       const points = [];
       const m = canvasMargin();
       const innerW = Math.max(1, state.width - 2 * m);
-      const innerH = Math.max(1, state.height - 2 * m);
+      const innerH = innerHeight();
       const densitySpacing = Math.sqrt(innerW * innerH / count) * .42;
       const spacing = Math.max(24, Math.min(110, densitySpacing));
       for (let i = 0; i < count; i++) {
@@ -140,13 +147,6 @@
         points.push(accepted || {id: i, u: .018 + Math.random() * .964, v: .018 + Math.random() * .964});
       }
       return points;
-    }
-
-    // Use the original normalized coordinates to decide collinearity: changing
-    // window size must not change which triangles are valid.
-    function nonCollinear(a, b, c) {
-      const p = state.points[a], q = state.points[b], r = state.points[c];
-      return Math.abs((q.u-p.u)*(r.v-p.v) - (q.v-p.v)*(r.u-p.u)) > 0.000001;
     }
 
     function resizeCanvas() {
@@ -228,7 +228,7 @@
         const hoveredPoint = state.hovered !== null ? pointPixel(state.hovered) : null;
         const b = hoveredPoint || state.pointer;
         if (state.hovered !== state.selected) {
-          const invalid = state.hovered !== null && state.edges.has(edgeKey(state.selected, state.hovered));
+          const invalid = state.hovered !== null && R.validate(state, state.selected, state.hovered) !== null;
           ctx.beginPath();
           ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y);
           ctx.lineWidth = 2.6;
@@ -267,36 +267,61 @@
       state.toastTimeout = setTimeout(() => dom.toast.classList.remove('is-visible'), 1500);
     }
 
+    function soloTurn() {
+      return state.timed && state.remainingMs[1-state.currentPlayer] <= 0;
+    }
+
     function updateUI() {
       dom.blueScore.textContent = state.scores[0];
       dom.redScore.textContent = state.scores[1];
+      $('blueLabel').textContent = playerName(0);
+      $('redLabel').textContent = playerName(1);
       dom.edgeCount.textContent = state.edges.size;
-      dom.edgeMax.textContent = state.points.length * (state.points.length - 1) / 2;
+      dom.edgeMax.textContent = state.moves.size;
       dom.turnIndicator.dataset.player = state.finished ? 'finished' : state.currentPlayer === 0 ? 'blue' : 'red';
-      dom.turnEyebrow.textContent = state.finished ? 'Game over' : state.bonusTurn ? 'Extra turn' : 'Current turn';
-      dom.turnName.textContent = state.finished ? 'Finished' : `${NAMES[state.currentPlayer]}'s turn`;
+      dom.turnEyebrow.textContent = state.finished ? 'Game over' : soloTurn() ? 'Solo play' : state.bonusTurn ? 'Extra turn' : 'Current turn';
+      dom.turnName.textContent = state.finished ? 'Finished' : machineTurn() ? 'Thinking…' : state.mode === 'computer' ? 'Your turn' : `${playerName(state.currentPlayer)}'s turn`;
+      dom.canvas.style.cursor = inputBlocked() ? 'default' : 'crosshair';
+      dom.canvas.setAttribute('aria-disabled', String(inputBlocked()));
       if (!state.finished) {
-        dom.hintText.textContent = state.selected !== null
-          ? 'Now choose another point or drag to connect.'
-          : state.timed && !state.clockStarted
-            ? 'Select your first point to start the countdown.'
-            : 'Connect two points. Close a triangle to keep your turn.';
+        dom.hintText.textContent = soloTurn()
+          ? `${playerName(1-state.currentPlayer)}: time expired. ${machineTurn() ? 'Computer continues alone…' : 'Continue playing until time or moves run out.'}`
+          : machineTurn() ? 'The computer is thinking…'
+          : state.selected !== null ? 'Choose another point or drag to connect.'
+          : state.timed && !state.clockStarted ? 'Select your first point to start the countdown.'
+          : 'Connect two points without crossing lines. Close a triangle to keep your turn.';
       }
     }
 
-    // Charge elapsed time ONLY to the player whose turn is active. Use
-    // performance.now() so changing the system clock cannot alter the game.
+    function clearSelection() {
+      state.selected = state.hovered = state.pointer = state.pointerDown = null;
+    }
+
+    function cancelMachine() {
+      clearTimeout(state.aiTimeout);
+      state.aiTimeout = null;
+      state.generation++;
+    }
+
+    // Only the active clock runs. On expiration, switch to the other player
+    // instead of awarding a victory. Never apply a stale move across a switch.
     function settleActiveClock(now = performance.now()) {
       if (!state.timed || !state.clockStarted || state.finished) return false;
       const player = state.currentPlayer;
-      const elapsed = Math.max(0, now - state.activeSince);
-      state.remainingMs[player] = Math.max(0, state.remainingMs[player] - elapsed);
+      state.remainingMs[player] = Math.max(0, state.remainingMs[player] - Math.max(0, now - state.activeSince));
       state.activeSince = now;
-      if (state.remainingMs[player] <= 0) {
-        endGame('timeout', player);
-        return true;
+      if (state.remainingMs[player] > 0) return false;
+      cancelMachine();
+      clearSelection();
+      state.bonusTurn = false;
+      if (state.remainingMs[1-player] <= 0) {
+        endGame('timeout');
+      } else {
+        state.currentPlayer = 1-player;
+        showToast(`${playerName(player)}: time expired.`);
+        updateUI(); requestDraw(); scheduleMachine();
       }
-      return false;
+      return true;
     }
 
     function clockText(milliseconds) {
@@ -306,7 +331,7 @@
     }
 
     function updateClock() {
-      if (!state.finished) settleActiveClock();
+      const switched = !state.finished && settleActiveClock();
       const clocks = [dom.blueClock, dom.redClock];
       const wrappers = [dom.blueClockWrap, dom.redClockWrap];
       const panels = [dom.bluePanel, dom.redPanel];
@@ -317,10 +342,15 @@
         panels[player].classList.toggle('is-clock-active', active);
         panels[player].classList.toggle('is-clock-urgent', active && state.remainingMs[player] <= 15000);
         panels[player].classList.toggle('is-clock-ready', state.timed && !state.clockStarted);
-        clocks[player].title = !state.clockStarted
+        const expired = state.timed && state.remainingMs[player] <= 0;
+        panels[player].classList.toggle('is-clock-expired', expired);
+        wrappers[player].querySelector('.player-clock__caption').textContent = expired ? 'Time expired' : 'Time left';
+        clocks[player].setAttribute('aria-label', `${playerName(player)} time remaining`);
+        clocks[player].title = expired ? 'Time expired' : !state.clockStarted
           ? 'Starts when the first point is selected'
           : active ? 'Counting down' : 'Clock paused';
       }
+      return switched;
     }
 
     function startClockOnce() {
@@ -330,105 +360,109 @@
       updateClock();
     }
 
-    function resetGame(generateNewPoints) {
-      const count = generateNewPoints
+    function resetGame(generateNewPoints, keepConfiguration = false) {
+      cancelMachine();
+      clearTimeout(state.toastTimeout);
+      const count = generateNewPoints && !keepConfiguration
         ? positiveInt(dom.pointCount.value, MIN_POINTS, 8)
         : state.points.length || 8;
-      if (generateNewPoints) {
-        dom.pointCount.value = count;
+      if (generateNewPoints && !keepConfiguration) {
+        state.mode = $('gameMode').value;
         state.timed = dom.timerEnabled.checked;
         state.durationSeconds = positiveInt(dom.timerMinutes.value, 1, 3) * 60;
-        dom.timerMinutes.value = state.durationSeconds / 60;
-        state.points = generatePoints(count);
       }
+      if (generateNewPoints) state.points = generatePoints(count);
+      dom.pointCount.value = count;
+      $('gameMode').value = state.mode;
+      dom.timerEnabled.checked = state.timed;
+      dom.timerMinutes.value = state.durationSeconds / 60;
+      dom.timerMinutes.disabled = !state.timed;
       state.edges.clear();
       state.triangles.clear();
       state.adjacency = Array.from({length: count}, () => new Set());
+      state.moves = R.initialMoves(state.points);
       state.scores = [0, 0];
       state.currentPlayer = 0;
-      state.selected = null;
-      state.hovered = null;
-      state.pointer = null;
-      state.pointerDown = null;
+      clearSelection();
+      state.started = true;
       state.finished = false;
       state.clockStarted = false;
       state.activeSince = 0;
       state.remainingMs = [state.durationSeconds * 1000, state.durationSeconds * 1000];
       state.bonusTurn = false;
       dom.overlay.hidden = true;
-      dom.hintText.textContent = state.timed
-        ? 'Select your first point to start the countdown.'
-        : 'Connect two points. Close a triangle to keep your turn.';
       dom.toast.classList.remove('is-visible');
-      dom.canvas.style.cursor = 'crosshair';
-      updateUI();
-      updateClock();
-      requestDraw();
+      updateUI(); updateClock(); requestDraw();
+      if (!state.moves.size) endGame('complete');
     }
 
-    // The last inserted edge (a,b) completes a triangle for each common
-    // neighbor c, i.e. edges (a,c) and (b,c) already existed.
-    function addEdge(a, b) {
-      if (state.finished) return;
-      updateClock();
-      if (state.finished) return;
-      if (a === b) { showToast('Choose two different points.'); return; }
-      if (state.edges.has(edgeKey(a,b))) { showToast('These points are already connected.'); return; }
-
+    function addEdge(a, b, expectedPlayer = state.currentPlayer) {
+      if (!state.started || state.finished || updateClock() || state.currentPlayer !== expectedPlayer) return false;
+      const error = R.validate(state,a,b);
+      if (error) { showToast(error); requestDraw(); return false; }
       const owner = state.currentPlayer;
-      const newTriangles = [];
-      for (const c of state.adjacency[a]) {
-        if (!state.adjacency[b].has(c) || !nonCollinear(a,b,c)) continue;
-        const key = triangleKey(a,b,c);
-        if (state.triangles.has(key)) continue;
-        const tri = {ids: [a,b,c], owner, createdAt: performance.now()};
-        state.triangles.set(key, tri);
-        newTriangles.push(tri);
+      const captured = R.place(state,a,b,owner,performance.now());
+      clearSelection();
+      if (captured > 0) showToast(`+${captured} ${captured === 1 ? 'triangle' : 'triangles'} · ${playerName(owner)}`);
+      state.bonusTurn = captured > 0;
+      // A capture retains the original extra-turn rule. An expired opponent
+      // is skipped even when no triangle has been captured.
+      if (!state.bonusTurn && !soloTurn()) {
+        state.currentPlayer = 1-owner;
+        // Do not debit the next player for committing the preceding move.
+        if (state.timed && state.clockStarted) state.activeSince = performance.now();
       }
-      state.edges.set(edgeKey(a,b), {a,b,owner});
-      state.adjacency[a].add(b);
-      state.adjacency[b].add(a);
-      state.scores[owner] += newTriangles.length;
-      state.selected = null;
-      state.pointerDown = null;
-      state.pointer = null;
-      state.hovered = null;
-      if (newTriangles.length > 0) showToast(`+${newTriangles.length} ${newTriangles.length === 1 ? 'triangle' : 'triangles'} for ${NAMES[owner]}!`);
-      // Completing one or more triangles lets that player take another move.
-      state.bonusTurn = newTriangles.length > 0;
-      if (!state.bonusTurn) state.currentPlayer = 1 - owner;
-      updateUI();
-      updateClock();
-      requestDraw();
-      const maxEdges = state.points.length * (state.points.length - 1) / 2;
-      if (state.edges.size === maxEdges) endGame('complete');
+      if (!state.moves.size) { endGame('complete'); return true; }
+      updateUI(); updateClock(); requestDraw(); scheduleMachine();
+      return true;
     }
 
-    function endGame(reason, timedOutPlayer = null) {
+    function scheduleMachine() {
+      if (!machineTurn() || state.aiTimeout !== null) return;
+      const generation = state.generation;
+      state.aiTimeout = setTimeout(() => {
+        state.aiTimeout = null;
+        if (generation !== state.generation || !machineTurn() || updateClock()) return;
+        if (!state.moves.size) { endGame('complete'); return; }
+        const {eligible,score} = R.strategy(state, soloTurn());
+        let i=0, best=null, bestValue=[-Infinity,-Infinity], ties=0;
+        function evaluateBatch() {
+          state.aiTimeout = null;
+          if (generation !== state.generation || !machineTurn() || updateClock()) return;
+          const until=performance.now()+8;
+          do {
+            const move=eligible[i++], value=score(move);
+            if (value[0]>bestValue[0] || (value[0]===bestValue[0] && value[1]>bestValue[1])) {
+              best=move;bestValue=value;ties=1;
+            } else if (value[0]===bestValue[0] && value[1]===bestValue[1] && Math.random()<1/++ties) best=move;
+          } while(i<eligible.length && performance.now()<until);
+          if(i<eligible.length) state.aiTimeout=setTimeout(evaluateBatch,0);
+          else if(best) addEdge(best.a,best.b,1);
+        }
+        evaluateBatch();
+      }, 420);
+    }
+
+    function endGame(reason) {
       if (state.finished) return;
       state.finished = true;
-      state.selected = null;
-      state.hovered = null;
-      state.pointer = null;
-      state.pointerDown = null;
+      cancelMachine(); clearSelection();
       const [blue, red] = state.scores;
-      // Chess-clock rule: running out of time loses the game, regardless
-      // of triangle count. Only a completed board is decided by points.
-      const winner = reason === 'timeout' ? 1 - timedOutPlayer
-        : blue === red ? null : blue > red ? 0 : 1;
-      dom.resultTitle.textContent = winner === null ? "It's a draw!" : `${NAMES[winner]} wins!`;
+      const winner = blue === red ? null : blue > red ? 0 : 1;
+      dom.resultTitle.textContent = winner === null ? "It's a draw!" : state.mode === 'computer' && winner===0 ? 'You win!' : `${playerName(winner)} wins!`;
       dom.resultTitle.style.color = winner === null ? '#1b2942' : COLORS[winner];
-      dom.resultSubtitle.textContent = reason === 'timeout'
-        ? `${NAMES[timedOutPlayer]} ran out of time. ${NAMES[winner]} wins on time.`
-        : 'All possible lines have been drawn.';
+      dom.resultSubtitle.textContent = (reason === 'timeout' ? 'Both players ran out of time.' : 'No valid lines remain.') + ' The triangle score decides the result.';
       dom.finalBlue.textContent = blue;
       dom.finalRed.textContent = red;
+      for (let i=0;i<2;i++) {
+        const prefix=i===0?'finalBlue':'finalRed';
+        $(prefix+'Label').textContent=playerName(i);
+        $(prefix+'Time').hidden=!state.timed;
+        $(prefix+'Time').textContent=clockText(state.remainingMs[i])+' left';
+      }
       dom.hintText.textContent = 'Game finished. Start a new game or restart this board.';
       dom.overlay.hidden = false;
-      dom.canvas.style.cursor = 'default';
-      updateUI();
-      requestDraw();
-      updateClock();
+      updateUI(); updateClock(); requestDraw();
       dom.playAgainButton.focus({preventScroll: true});
     }
 
@@ -448,9 +482,8 @@
     }
 
     function onPointerDown(event) {
-      if (state.finished || !event.isPrimary || (event.pointerType === 'mouse' && event.button !== 0)) return;
-      updateClock();
-      if (state.finished) return;
+      if (inputBlocked() || !event.isPrimary || (event.pointerType === 'mouse' && event.button !== 0)) return;
+      if (updateClock() || inputBlocked()) return;
       event.preventDefault();
       const pos = getPosition(event);
       state.pointer = pos;
@@ -477,7 +510,7 @@
     }
 
     function onPointerMove(event) {
-      if (state.finished) return;
+      if (inputBlocked()) return;
       // Ignore unrelated pointers in a multitouch gesture.
       if (state.pointerDown && dom.canvas.hasPointerCapture && !dom.canvas.hasPointerCapture(event.pointerId)) return;
       const pos = getPosition(event);
@@ -491,7 +524,7 @@
     }
 
     function onPointerUp(event) {
-      if (state.finished || !state.pointerDown) return;
+      if (inputBlocked() || !state.pointerDown || updateClock() || inputBlocked()) return;
       const down = state.pointerDown;
       state.pointerDown = null;
       const pos = getPosition(event);
@@ -534,9 +567,31 @@
     });
     dom.newGameButton.addEventListener('click', () => resetGame(true));
     dom.restartButton.addEventListener('click', () => resetGame(false));
-    dom.playAgainButton.addEventListener('click', () => resetGame(true));
+    dom.playAgainButton.addEventListener('click', () => resetGame(true, true));
+    const setup = $('setupDialog');
+    function openSetup() {
+      $('setupPoints').value = dom.pointCount.value;
+      $('setupTimed').checked = dom.timerEnabled.checked;
+      $('setupMinutes').value = dom.timerMinutes.value;
+      $('setupMinutes').disabled = !$('setupTimed').checked;
+      setup.querySelector(`input[name=setupMode][value=${$('gameMode').value}]`).checked = true;
+      $('cancelSetup').hidden = !state.started;
+      setup.showModal();
+    }
+    $('setupTimed').addEventListener('change', () => $('setupMinutes').disabled = !$('setupTimed').checked);
+    $('setupForm').addEventListener('submit', event => {
+      event.preventDefault();
+      $('gameMode').value = setup.querySelector('input[name=setupMode]:checked').value;
+      dom.pointCount.value = $('setupPoints').value;
+      dom.timerEnabled.checked = $('setupTimed').checked;
+      dom.timerMinutes.value = $('setupMinutes').value;
+      setup.close(); resetGame(true);
+    });
+    $('resultSettingsButton').addEventListener('click', openSetup);
+    $('cancelSetup').addEventListener('click', () => setup.close());
+    setup.addEventListener('cancel', event => { if (!state.started) event.preventDefault(); });
     document.addEventListener('keydown', event => {
-      if (event.key === 'Escape' && !state.finished && state.selected !== null) {
+      if (event.key === 'Escape' && !inputBlocked() && state.selected !== null) {
         state.selected = null;
         state.pointerDown = null;
         state.pointer = null;
@@ -546,5 +601,5 @@
     const observer = new ResizeObserver(resizeCanvas);
     observer.observe(dom.board);
     resizeCanvas();
-    resetGame(true);
+    openSetup();
     setInterval(updateClock, 150);
