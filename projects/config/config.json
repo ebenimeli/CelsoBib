@@ -1,0 +1,17 @@
+{
+  "privateAccessKey": "all",
+  "defaultCategory": "all",
+  "openLinksInNewTab": true,
+  "infiniteCarousel": true,
+  "showPositionIndicator": true,
+  "showCategoryFilter": true,
+  "theme": "auto",
+  "categoryLabels": {"apps": "Aplicaciones", "blogs": "Blogs", "edu": "Educación", "otros": "Otros"},
+  "carousel": {
+    "visibleItems": 5,
+    "centralItemScale": 1.0,
+    "adjacentItemScale": 0.85,
+    "outerItemScale": 0.7,
+    "animationDuration": 350
+  }
+}
