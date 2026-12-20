@@ -1,0 +1,289 @@
+# position: "a1" ... "h8". Se admiten mayúsculas y minúsculas.
+# Omite position o usa "" para ofrecer el artículo solo en ¡Al azar!
+# Si se repite una casilla, se usa el primer producto activo con enlace válido.
+# Sustituye los enlaces de ejemplo de example.org antes del uso comercial.
+products:
+  - id: chessnut-go
+    active: true
+    position: "a1"
+    category: electronic-boards
+    image: assets/images/products/chessnut-go.webp
+
+    name:
+      es: "Chessnut Go – Ajedrez electrónico portátil"
+      en: "Chessnut Go – Portable Electronic Chessboard"
+      de: "Chessnut Go – Tragbares elektronisches Schachbrett"
+
+    description:
+      es: "Tablero inteligente de viaje con piezas magnéticas, reconocimiento automático de piezas y diseño compacto. Disfruta del ajedrez en cualquier lugar."
+      en: "Smart travel chessboard with magnetic pieces, automatic piece recognition and a compact design. Enjoy chess wherever you go."
+      de: "Intelligentes Reiseschachbrett mit magnetischen Figuren, automatischer Figurenerkennung und kompaktem Design. Genieße Schach überall."
+
+    urls:
+      es-ES: "https://link.amazon/B00ZLtNp0"
+      es: "https://link.amazon/B00ZLtNp0"
+      default: "https://www.amazon.es/dp/B0D4VFLKDS"
+  - id: pawn
+    active: true
+    position: "a2"
+    category: figures
+    image: assets/images/products/pawn.svg
+    name:
+      es: "Peón"
+      en: "Pawn"
+      de: "Bauer"
+    description:
+      es: "Figura de madera"
+      en: "Wooden figurine"
+      de: "Holzfigur"
+    urls:
+      es-ES: "https://example.org/es-ES/pawn"
+      es: "https://example.org/es/pawn"
+      en-US: "https://example.org/en-US/pawn"
+      en-GB: "https://example.org/en-GB/pawn"
+      en: "https://example.org/en/pawn"
+      de-DE: "https://example.org/de-DE/pawn"
+      de: "https://example.org/de/pawn"
+      default: "https://example.org/default/pawn"
+  - id: rook
+    active: true
+    position: "a8"
+    category: figures
+    image: assets/images/products/rook.svg
+    name:
+      es: "Torre"
+      en: "Rook"
+      de: "Turm"
+    description:
+      es: "Figura de madera"
+      en: "Wooden figurine"
+      de: "Holzfigur"
+    urls:
+      es-ES: "https://example.org/es-ES/rook"
+      es: "https://example.org/es/rook"
+      en-US: "https://example.org/en-US/rook"
+      en-GB: "https://example.org/en-GB/rook"
+      en: "https://example.org/en/rook"
+      de-DE: "https://example.org/de-DE/rook"
+      de: "https://example.org/de/rook"
+      default: "https://example.org/default/rook"
+  - id: bishop
+    active: true
+    position: "c1"
+    category: figures
+    image: assets/images/products/bishop.svg
+    name:
+      es: "Alfil"
+      en: "Bishop"
+      de: "Läufer"
+    description:
+      es: "Figura de madera"
+      en: "Wooden figurine"
+      de: "Holzfigur"
+    urls:
+      es-ES: "https://example.org/es-ES/bishop"
+      es: "https://example.org/es/bishop"
+      en-US: "https://example.org/en-US/bishop"
+      en-GB: "https://example.org/en-GB/bishop"
+      en: "https://example.org/en/bishop"
+      de-DE: "https://example.org/de-DE/bishop"
+      de: "https://example.org/de/bishop"
+      default: "https://example.org/default/bishop"
+  - id: queen
+    active: true
+    position: "d8"
+    category: figures
+    image: assets/images/products/queen.svg
+    name:
+      es: "Dama"
+      en: "Queen"
+      de: "Dame"
+    description:
+      es: "Figura de madera"
+      en: "Wooden figurine"
+      de: "Holzfigur"
+    urls:
+      es-ES: "https://example.org/es-ES/queen"
+      es: "https://example.org/es/queen"
+      en-US: "https://example.org/en-US/queen"
+      en-GB: "https://example.org/en-GB/queen"
+      en: "https://example.org/en/queen"
+      de-DE: "https://example.org/de-DE/queen"
+      de: "https://example.org/de/queen"
+      default: "https://example.org/default/queen"
+  - id: king
+    active: true
+    position: "e1"
+    category: figures
+    image: assets/images/products/king.svg
+    name:
+      es: "Rey"
+      en: "King"
+      de: "König"
+    description:
+      es: "Figura de madera"
+      en: "Wooden figurine"
+      de: "Holzfigur"
+    urls:
+      es-ES: "https://example.org/es-ES/king"
+      es: "https://example.org/es/king"
+      en-US: "https://example.org/en-US/king"
+      en-GB: "https://example.org/en-GB/king"
+      en: "https://example.org/en/king"
+      de-DE: "https://example.org/de-DE/king"
+      de: "https://example.org/de/king"
+      default: "https://example.org/default/king"
+  - id: knight
+    active: true
+    position: "g8"
+    category: figures
+    image: assets/images/products/knight.svg
+    name:
+      es: "Caballo"
+      en: "Knight"
+      de: "Springer"
+    description:
+      es: "Figura de madera"
+      en: "Wooden figurine"
+      de: "Holzfigur"
+    urls:
+      es-ES: "https://example.org/es-ES/knight"
+      es: "https://example.org/es/knight"
+      en-US: "https://example.org/en-US/knight"
+      en-GB: "https://example.org/en-GB/knight"
+      en: "https://example.org/en/knight"
+      de-DE: "https://example.org/de-DE/knight"
+      de: "https://example.org/de/knight"
+      default: "https://example.org/default/knight"
+  - id: chessboard
+    active: true
+    position: "b6"
+    category: accessories
+    image: assets/images/products/chessboard.svg
+    name:
+      es: "Tablero"
+      en: "Chessboard"
+      de: "Schachbrett"
+    description:
+      es: "Tablero plegable"
+      en: "Folding board"
+      de: "Klappbrett"
+    urls:
+      es-ES: "https://example.org/es-ES/chessboard"
+      es: "https://example.org/es/chessboard"
+      en-US: "https://example.org/en-US/chessboard"
+      en-GB: "https://example.org/en-GB/chessboard"
+      en: "https://example.org/en/chessboard"
+      de-DE: "https://example.org/de-DE/chessboard"
+      de: "https://example.org/de/chessboard"
+      default: "https://example.org/default/chessboard"
+  - id: chess-clock
+    active: true
+    position: "g3"
+    category: accessories
+    image: assets/images/products/chess-clock.svg
+    name:
+      es: "Reloj"
+      en: "Chess clock"
+      de: "Schachuhr"
+    description:
+      es: "Dos esferas"
+      en: "Twin dials"
+      de: "Zwei Zifferblätter"
+    urls:
+      es-ES: "https://example.org/es-ES/chess-clock"
+      es: "https://example.org/es/chess-clock"
+      en-US: "https://example.org/en-US/chess-clock"
+      en-GB: "https://example.org/en-GB/chess-clock"
+      en: "https://example.org/en/chess-clock"
+      de-DE: "https://example.org/de-DE/chess-clock"
+      de: "https://example.org/de/chess-clock"
+      default: "https://example.org/default/chess-clock"
+  - id: tactics
+    active: true
+    position: "d4"
+    category: accessories
+    image: assets/images/products/tactics.svg
+    name:
+      es: "Táctica"
+      en: "Tactics"
+      de: "Taktik"
+    description:
+      es: "Libro de ejercicios"
+      en: "Workbook"
+      de: "Übungsbuch"
+    urls:
+      es-ES: "https://example.org/es-ES/tactics"
+      es: "https://example.org/es/tactics"
+      en-US: "https://example.org/en-US/tactics"
+      en-GB: "https://example.org/en-GB/tactics"
+      en: "https://example.org/en/tactics"
+      de-DE: "https://example.org/de-DE/tactics"
+      de: "https://example.org/de/tactics"
+      default: "https://example.org/default/tactics"
+  - id: badge
+    active: true
+    position: "f6"
+    category: accessories
+    image: assets/images/products/badge.svg
+    name:
+      es: "Insignia"
+      en: "Badge"
+      de: "Anstecker"
+    description:
+      es: "Caballo esmaltado"
+      en: "Enamel knight"
+      de: "Emaillierter Springer"
+    urls:
+      es-ES: "https://example.org/es-ES/badge"
+      es: "https://example.org/es/badge"
+      en-US: "https://example.org/en-US/badge"
+      en-GB: "https://example.org/en-GB/badge"
+      en: "https://example.org/en/badge"
+      de-DE: "https://example.org/de-DE/badge"
+      de: "https://example.org/de/badge"
+      default: "https://example.org/default/badge"
+  - id: mug
+    active: true
+    position: "h5"
+    category: accessories
+    image: assets/images/products/mug.svg
+    name:
+      es: "Taza"
+      en: "Mug"
+      de: "Tasse"
+    description:
+      es: "Cerámica"
+      en: "Ceramic"
+      de: "Keramik"
+    urls:
+      es-ES: "https://example.org/es-ES/mug"
+      es: "https://example.org/es/mug"
+      en-US: "https://example.org/en-US/mug"
+      en-GB: "https://example.org/en-GB/mug"
+      en: "https://example.org/en/mug"
+      de-DE: "https://example.org/de-DE/mug"
+      de: "https://example.org/de/mug"
+      default: "https://example.org/default/mug"
+  - id: t-shirt
+    active: true
+    position: "c7"
+    category: accessories
+    image: assets/images/products/t-shirt.svg
+    name:
+      es: "Camiseta"
+      en: "T-shirt"
+      de: "T-Shirt"
+    description:
+      es: "Algodón"
+      en: "Cotton"
+      de: "Baumwolle"
+    urls:
+      es-ES: "https://example.org/es-ES/t-shirt"
+      es: "https://example.org/es/t-shirt"
+      en-US: "https://example.org/en-US/t-shirt"
+      en-GB: "https://example.org/en-GB/t-shirt"
+      en: "https://example.org/en/t-shirt"
+      de-DE: "https://example.org/de-DE/t-shirt"
+      de: "https://example.org/de/t-shirt"
+      default: "https://example.org/default/t-shirt"

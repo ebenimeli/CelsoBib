@@ -1,0 +1,53 @@
+# ChessApp 3.1 · Guarda en UTF-8 y recarga la página para aplicar los cambios.
+# Usa espacios para sangrar y true o false sin comillas.
+# Las preferencias guardadas por el usuario prevalecen sobre los valores iniciales.
+app:
+  name: "ChessApp"
+  author: "Enrique Benimeli"
+  language: auto       # auto, es, en o de
+  theme: auto          # auto, light o dark
+
+# Cambia enabled a false para retirar el módulo completo del panel.
+modules:
+  coordinates:         # Entrena coordenadas
+    enabled: true
+  movements:           # Entrena movimientos
+    enabled: true
+  multiplayer:         # Jugar por turnos
+    enabled: true
+  computer:            # Jugar contra la máquina
+    enabled: true
+  shopping:            # ¡De compras!
+    enabled: false
+
+splash:
+  enabled: true
+  oncePerSession: true # false para mostrarla en cada recarga
+  duration: 4000       # Milisegundos de carga, de 0 a 15000
+
+board:
+  orientation: white   # white o black, color situado abajo
+  coordinates: true    # Mostrar las letras y los números
+  dots: true           # Ayudas exclusivas de Entrena movimientos
+  paths: true
+  dragThreshold: 6     # Desplazamiento en píxeles para iniciar el arrastre (2–30)
+
+training:
+  seconds: 15          # Tiempo inicial entre min y max
+  min: 5               # De 1 a 300 segundos
+  max: 300             # Hasta 3600 segundos
+  step: 5              # Incremento de los botones − y +
+  feedback: 260        # Duración de la señal de acierto o fallo en milisegundos
+
+computer:
+  level: 1             # Dificultad inicial, de 1 a 10
+
+# Duraciones en milisegundos, de 0 a 3000. Se respeta el movimiento reducido del sistema.
+animations:
+  enabled: true
+  pieces: 185          # Jugadas y retorno al cancelar un arrastre
+  rotation: 360        # Giro del tablero
+  products: 350        # Giro de la imagen de un producto
+  reorder: 300         # Cambio de posición del módulo
+  interface: 240       # Apertura del panel, flechas y tema
+  fade: 400            # Entrada y salida de la pantalla inicial

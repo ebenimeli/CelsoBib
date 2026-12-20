@@ -1,0 +1,1 @@
+import{basic as s}from"./basic.js";self.onmessage=({data:e})=>self.postMessage(s(e.fen,e.profile));
