@@ -2,16 +2,35 @@
 <rss version="2.0">
   <channel>
     <title>Enrique Benimeli</title>
-    <link>https://www.ebenimeli.org/</link>
+    <link>https://www.ebenimeli.org/new/</link>
     <description>Código, letra y aula. Informática, educación y proyectos de Enrique Benimeli.</description>
     <language>es</language>
     <item>
-      <title>Hola, mundo</title>
-      <link>https://www.ebenimeli.org/blog/hola-mundo/</link>
-      <guid>https://www.ebenimeli.org/blog/hola-mundo/</guid>
-      <description>(Nuevo) primer artículo</description>
-      <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
-      <category>General</category>
+      <title>La dama en su color</title>
+      <link>https://www.ebenimeli.org/new/blog/la-dama-en-su-color/</link>
+      <guid>https://www.ebenimeli.org/new/blog/la-dama-en-su-color/</guid>
+      <description>Cómo aprender a programar enseñando a un ordenador a mover las piezas de ajedrez.</description>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Programación</category>
+      <category>Educación</category>
+    </item>
+    <item>
+      <title>Una IA en el aula, ¿quién hace las preguntas?</title>
+      <link>https://www.ebenimeli.org/new/blog/una-ia-en-el-aula/</link>
+      <guid>https://www.ebenimeli.org/new/blog/una-ia-en-el-aula/</guid>
+      <description>Una actividad para aprender a revisar las respuestas de un asistente en clase.</description>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Educación</category>
+      <category>Inteligencia artificial</category>
+    </item>
+    <item>
+      <title>Dénia, cada mañana</title>
+      <link>https://www.ebenimeli.org/new/blog/denia-cada-manana/</link>
+      <guid>https://www.ebenimeli.org/new/blog/denia-cada-manana/</guid>
+      <description>Lo que hay detrás de DéniaHoy, un canal de Telegram que mira al mar.</description>
+      <pubDate>Sun, 06 Sep 2026 12:00:00 +0000</pubDate>
+      <category>Tecnología</category>
+      <category>Dénia</category>
     </item>
   </channel>
 </rss>

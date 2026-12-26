@@ -1,91 +1,125 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.ebenimeli.org/</loc>
+    <loc>https://www.ebenimeli.org/new/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/actividad/</loc>
+    <loc>https://www.ebenimeli.org/new/actividad/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/ahora/</loc>
+    <loc>https://www.ebenimeli.org/new/ahora/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/biblioteca/</loc>
+    <loc>https://www.ebenimeli.org/new/biblioteca/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/cambios/</loc>
+    <loc>https://www.ebenimeli.org/new/cambios/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/coin/</loc>
+    <loc>https://www.ebenimeli.org/new/coin/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/colofon/</loc>
+    <loc>https://www.ebenimeli.org/new/colofon/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/contacto/</loc>
+    <loc>https://www.ebenimeli.org/new/contacto/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/moneda/</loc>
+    <loc>https://www.ebenimeli.org/new/moneda/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/muenze/</loc>
+    <loc>https://www.ebenimeli.org/new/muenze/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/notas/</loc>
+    <loc>https://www.ebenimeli.org/new/notas/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/proyectos/</loc>
+    <loc>https://www.ebenimeli.org/new/proyectos/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/publicaciones/</loc>
+    <loc>https://www.ebenimeli.org/new/publicaciones/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/recursos/</loc>
+    <loc>https://www.ebenimeli.org/new/recursos/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/sobre-mi/</loc>
+    <loc>https://www.ebenimeli.org/new/sobre-mi/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/uses/</loc>
+    <loc>https://www.ebenimeli.org/new/uses/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/proyectos/ubicapp/</loc>
+    <loc>https://www.ebenimeli.org/new/proyectos/ubicapp/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/proyectos/chess/</loc>
+    <loc>https://www.ebenimeli.org/new/proyectos/chess/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/proyectos/denia/</loc>
+    <loc>https://www.ebenimeli.org/new/proyectos/denia/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/proyectos/ada/</loc>
+    <loc>https://www.ebenimeli.org/new/proyectos/ada/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/proyectos/notas/</loc>
+    <loc>https://www.ebenimeli.org/new/proyectos/notas/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/proyectos/evalreport/</loc>
+    <loc>https://www.ebenimeli.org/new/proyectos/evalreport/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/proyectos/rubrica/</loc>
+    <loc>https://www.ebenimeli.org/new/proyectos/rubrica/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/blog/</loc>
+    <loc>https://www.ebenimeli.org/new/proyectos/simulador/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/blog/tema/general/</loc>
+    <loc>https://www.ebenimeli.org/new/blog/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/blog/categoria/general/</loc>
+    <loc>https://www.ebenimeli.org/new/blog/tema/denia/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/blog/tipo/articulo/</loc>
+    <loc>https://www.ebenimeli.org/new/blog/tema/educacion/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/blog/archivo/</loc>
+    <loc>https://www.ebenimeli.org/new/blog/tema/inteligencia-artificial/</loc>
   </url>
   <url>
-    <loc>https://www.ebenimeli.org/blog/hola-mundo/</loc>
+    <loc>https://www.ebenimeli.org/new/blog/tema/programacion/</loc>
+  </url>
+  <url>
+    <loc>https://www.ebenimeli.org/new/blog/tema/tecnologia/</loc>
+  </url>
+  <url>
+    <loc>https://www.ebenimeli.org/new/blog/categoria/educacion/</loc>
+  </url>
+  <url>
+    <loc>https://www.ebenimeli.org/new/blog/categoria/tecnologia/</loc>
+  </url>
+  <url>
+    <loc>https://www.ebenimeli.org/new/blog/tipo/tutorial/</loc>
+  </url>
+  <url>
+    <loc>https://www.ebenimeli.org/new/blog/tipo/articulo/</loc>
+  </url>
+  <url>
+    <loc>https://www.ebenimeli.org/new/blog/tipo/proyecto/</loc>
+  </url>
+  <url>
+    <loc>https://www.ebenimeli.org/new/blog/serie/programar-en-clase/</loc>
+  </url>
+  <url>
+    <loc>https://www.ebenimeli.org/new/blog/archivo/</loc>
+  </url>
+  <url>
+    <loc>https://www.ebenimeli.org/new/blog/la-dama-en-su-color/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.ebenimeli.org/new/blog/una-ia-en-el-aula/</loc>
+  </url>
+  <url>
+    <loc>https://www.ebenimeli.org/new/blog/denia-cada-manana/</loc>
   </url>
 </urlset>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Enrique Benimeli · Tecnología</title>
+    <link>https://www.ebenimeli.org/new/blog/categoria/tecnologia/</link>
+    <description>Código, letra y aula. Informática, educación y proyectos de Enrique Benimeli.</description>
+    <language>es</language>
+    <item>
+      <title>Dénia, cada mañana</title>
+      <link>https://www.ebenimeli.org/new/blog/denia-cada-manana/</link>
+      <guid>https://www.ebenimeli.org/new/blog/denia-cada-manana/</guid>
+      <description>Lo que hay detrás de DéniaHoy, un canal de Telegram que mira al mar.</description>
+      <pubDate>Sun, 06 Sep 2026 12:00:00 +0000</pubDate>
+      <category>Tecnología</category>
+      <category>Dénia</category>
+    </item>
+  </channel>
+</rss>

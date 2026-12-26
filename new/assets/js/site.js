@@ -27,7 +27,7 @@ const normalise = str => str.toLocaleLowerCase('es').normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '').trim();
 function articles() {
   if (!pending) {
-    pending = fetch('/search.json').then(res => {
+    pending = fetch((root.dataset.base || '') + '/search.json').then(res => {
       if (!res.ok) throw new Error('Índice no disponible');
       return res.json();
     }).then(items => items.map(p => ({

@@ -2,15 +2,22 @@
 <rss version="2.0">
   <channel>
     <title>Enrique Benimeli · Notas</title>
-    <link>https://www.ebenimeli.org/notas/</link>
+    <link>https://www.ebenimeli.org/new/notas/</link>
     <description>Código, letra y aula. Informática, educación y proyectos de Enrique Benimeli.</description>
     <language>es</language>
     <item>
-      <title>Feliz Navidad</title>
-      <link>https://www.ebenimeli.org/notas/#navidad2026</link>
-      <guid>https://www.ebenimeli.org/notas/#navidad2026</guid>
-      <description>¡Feliz Navidad!</description>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+      <title>Dos casillas y una</title>
+      <link>https://www.ebenimeli.org/new/notas/#caballo</link>
+      <guid>https://www.ebenimeli.org/new/notas/#caballo</guid>
+      <description>Ocho saltos posibles en el centro del tablero. Solo dos en una esquina. Una buena pregunta para empezar la clase de programación es qué ha cambiado si la regla del caballo sigue siendo la misma.</description>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Diez lanzamientos</title>
+      <link>https://www.ebenimeli.org/new/notas/#moneda</link>
+      <guid>https://www.ebenimeli.org/new/notas/#moneda</guid>
+      <description>Antes de lanzar una moneda diez veces, escribe cómo esperas que salga la secuencia de caras y cruces. Compárala después con la real. ¿En cuál de las dos hay más repeticiones? Probar el simulador .</description>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
